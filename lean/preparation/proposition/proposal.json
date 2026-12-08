@@ -1,0 +1,101 @@
+{
+  "clauses": [
+    {
+      "excerpt": "finite-dimensional perfect evolution algebras",
+      "id": "rational-evolution-algebras",
+      "lean_fragment": "∃ A B : RationalEvolutionAlgebra",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "It is perfect if the $K$-linear span of all products is the whole algebra.",
+      "id": "perfection",
+      "lean_fragment": "Perfect A.multiplication ∧ Perfect B.multiplication",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "after scalar extension to $\\mathbb{R}$",
+      "id": "real-extension",
+      "lean_fragment": "IsomorphicOver ℝ A B",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "to $\\mathbb{Q}_p$ for every prime $p$",
+      "id": "padic-extensions",
+      "lean_fragment": "IsomorphicOver (Padic p) A B",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "but are not isomorphic over $\\mathbb{Q}$",
+      "id": "rational-nonisomorphism",
+      "lean_fragment": "¬ Isomorphic A.multiplication B.multiplication",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-c95ede64e988b13b672da2d528bfc9f34eeb1afb",
+  "reading": {
+    "en": {
+      "contribution": "The Lean proposition ranges over pairs of finite-dimensional perfect rational evolution algebras. It uses their actual tensor scalar extensions to ℝ and to each ℚₚ, and multiplicative linear bijections over the stated fields.",
+      "credit": "Ivan Kaygorodov, Cándido Martín González and Antonio Viruel posed Conjecture 7 in arXiv:2610.22248v1. Dylan Z. Liu gave a written refutation in Corollary 1.2 of The Hasse Principle for Perfect Evolution Algebras, DOI 10.5281/zenodo.23608082.",
+      "motivation": "Conjecture 7 asks whether two perfect rational evolution algebras can share their isomorphism class at every completion of ℚ yet have distinct rational classes.",
+      "statement": "Do there exist finite-dimensional perfect evolution algebras $A$ and $B$ over $\\mathbb{Q}$ that are isomorphic after scalar extension to $\\mathbb{R}$ and to $\\mathbb{Q}_p$ for every prime $p$, but are not isomorphic over $\\mathbb{Q}$?",
+      "title": "Failure of the Hasse Principle for Perfect Evolution Algebras (Kaygorodov–Martín González–Viruel Conjecture 7)"
+    },
+    "zh": {
+      "contribution": "Lean 命题量化任意一对有限维完备演化有理代数，以张量积实现到实数域和每个素数对应的 p 进数域的扩标量，同构取保持乘法的线性双射。",
+      "credit": "Ivan Kaygorodov、Cándido Martín González 与 Antonio Viruel 在 arXiv:2610.22248v1 提出猜想 7。Dylan Z. Liu 在《The Hasse Principle for Perfect Evolution Algebras》推论 1.2 给出书面否证，DOI 为 10.5281/zenodo.23608082。",
+      "motivation": "猜想 7 问两个完备演化有理代数能否在有理数域的每个完备化上同构，却在有理数域上不同构。",
+      "statement": "是否存在两个有限维完备演化 $\\mathbb{Q}$-代数 $A$ 和 $B$，在扩标量到 $\\mathbb{R}$ 后同构，且对每个素数 $p$ 在扩标量到 $\\mathbb{Q}_p$ 后同构，但在 $\\mathbb{Q}$ 上不同构？",
+      "title": "Kaygorodov–Martín González–Viruel 猜想 7（完备演化代数的哈塞原理失效）"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-181938-6520-KMVConjecture7EvolutionAlgebraHasseFailure",
+  "review_scope": {
+    "boundary_cases": "The two dimensions are free to vary and any local isomorphism forces equality. Dimension zero gives no witness to rational nonisomorphism. Disconnected supports and arbitrary local isomorphisms are included.",
+    "correspondence": {
+      "conclusion": "The existence conjecture asserts that such a pair can be nonisomorphic over ℚ.",
+      "correspondence": "The frozen existential proposition has precisely these conjuncts. Its isomorphism relation allows all multiplicative linear bijections. Lean elaborates the frozen file and the equivalence with the fixed upstream proposition.",
+      "definitions": "A rational evolution algebra has a rational natural basis. Perfection means that the span of pair products equals the carrier. A field extension extends the product bilinearly on the tensor product and isomorphisms preserve multiplication.",
+      "hypotheses": "The same two perfect rational evolution algebras are isomorphic over ℝ and over ℚₚ for every prime p.",
+      "reviewer": "site-review-NOHwetSJSiZd-OLBmAwg2521rivE40RFI7kkMgs8ykc",
+      "scope": "The target is Conjecture 7. Question 44 asks about forms and their classification, Question 45 concerns reduction modulo primes, and the cyclic rank-two example in the source discussion is a special case.",
+      "source_statement": "arXiv:2610.22248v1, §2.3, p. 28, Conjecture 7. Page 3, §1.1 supplies the finite-dimensional convention and the definitions."
+    },
+    "dependencies": "Mathlib at 56a005855ea17e0b0958f73ec801ae140b0a1679 supplies the linear and p-adic constructions. Liu's Corollary 1.2 and §§2–5 give the written refutation. The fixed TrureTuring module defines the same claim and proves one-field monomial and component reductions.",
+    "domains": "The two carriers are arbitrary finite-dimensional ℚ-vector spaces with rational natural bases. The local domains are ℝ and Padic p for every natural prime p.",
+    "nonvacuity": "The hypotheses on the class of algebras and the local conditions are simultaneously satisfied by a pair consisting of the same one-dimensional algebra with basis vector e and e² = e. The existence claim also requires rational nonisomorphism.",
+    "preparer": "site-publication-c95ede64e988b13b672da2d528bfc9f34eeb1afb",
+    "reviewer": "site-review-NOHwetSJSiZd-OLBmAwg2521rivE40RFI7kkMgs8ykc",
+    "source_sha256": "f35e0a546b69bee82d2873c2b812efffcb8b757b1891eb881bb1942a57175197",
+    "target_digest": "6945ab16eaf434d02769500671d93073505ad650a961bc686bf61f860d68b08d"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ivan Kaygorodov",
+      "Cándido Martín González",
+      "Antonio Viruel"
+    ],
+    "locator": "arXiv:2610.22248v1, §2.3, p. 28, Conjecture 7 (Failure of the Hasse principle).",
+    "path": "README.md",
+    "prior_credit": "Kaygorodov, Martín González and Viruel posed the existence conjecture in v1. Dylan Z. Liu gave a written refutation in Corollary 1.2 of The Hasse Principle for Perfect Evolution Algebras. For perfect evolution algebras over $\\mathbb{Q}$, isomorphism over every $\\mathbb{Q}_p$ already implies isomorphism over $\\mathbb{Q}$.",
+    "revision": "c95ede64e988b13b672da2d528bfc9f34eeb1afb",
+    "sha256": "f35e0a546b69bee82d2873c2b812efffcb8b757b1891eb881bb1942a57175197"
+  },
+  "source_digest": "f35e0a546b69bee82d2873c2b812efffcb8b757b1891eb881bb1942a57175197",
+  "sources": {
+    "README.md": {
+      "sha256": "f35e0a546b69bee82d2873c2b812efffcb8b757b1891eb881bb1942a57175197"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.LinearAlgebra.BilinearForm.TensorProduct\nimport Mathlib.LinearAlgebra.FiniteDimensional.Defs\nimport Mathlib.NumberTheory.Padics.PadicNumbers\n\nopen Module\n\n/-- Bilinear multiplication on a vector space. -/\nabbrev KMVConjecture7.Product (K V : Type*) [Field K] [AddCommGroup V] [Module K V] :=\n  V →ₗ[K] V →ₗ[K] V\n\nopen KMVConjecture7\n\n/-- Perfection means that the pair products span the algebra. -/\ndef KMVConjecture7.Perfect {K V : Type*} [Field K] [AddCommGroup V] [Module K V]\n    (mul : Product K V) : Prop :=\n  Submodule.span K {z | ∃ x y, mul x y = z} = ⊤\n\ndef KMVConjecture7.IsNaturalBasis {n : ℕ} {V : Type} [AddCommGroup V] [Module ℚ V]\n    (mul : Product ℚ V) (b : Basis (Fin n) ℚ V) : Prop :=\n  ∀ i j, i ≠ j → mul (b i) (b j) = 0\n\nstructure KMVConjecture7.RationalEvolutionAlgebra where\n  Carrier : Type\n  [addCommGroup : AddCommGroup Carrier]\n  [rationalModule : Module ℚ Carrier]\n  [finiteDimensional : FiniteDimensional ℚ Carrier]\n  multiplication : Product ℚ Carrier\n  natural : ∃ n : ℕ, ∃ b : Basis (Fin n) ℚ Carrier, IsNaturalBasis multiplication b\n\ninstance (A : RationalEvolutionAlgebra) : AddCommGroup A.Carrier := A.addCommGroup\ninstance (A : RationalEvolutionAlgebra) : Module ℚ A.Carrier := A.rationalModule\n\n/-- Any linear equivalence preserving multiplication is an algebra isomorphism. -/\ndef KMVConjecture7.Isomorphic {K V W : Type*} [Field K] [AddCommGroup V] [Module K V]\n    [AddCommGroup W] [Module K W] (mulA : Product K V) (mulB : Product K W) : Prop :=\n  ∃ f : V ≃ₗ[K] W, ∀ x y, f (mulA x y) = mulB (f x) (f y)\n\n/-- Isomorphism after tensoring the rational spaces and their products with K. -/\ndef KMVConjecture7.IsomorphicOver (K : Type) [Field K] [Algebra ℚ K]\n    (A B : RationalEvolutionAlgebra) : Prop :=\n  Isomorphic (LinearMap.BilinMap.baseChange K A.multiplication)\n    (LinearMap.BilinMap.baseChange K B.multiplication)\n\n/-- Kaygorodov–Martín González–Viruel, Conjecture 7. -/\ndef wishpool_target_prop : Prop :=\n  ∃ A B : RationalEvolutionAlgebra,\n    Perfect A.multiplication ∧ Perfect B.multiplication ∧\n    IsomorphicOver ℝ A B ∧\n    (∀ (p : ℕ) (hp : p.Prime),\n      letI : Fact p.Prime := ⟨hp⟩\n      IsomorphicOver (Padic p) A B) ∧\n    ¬ Isomorphic A.multiplication B.multiplication\n",
+    "state": "preparing",
+    "target_digest": "6945ab16eaf434d02769500671d93073505ad650a961bc686bf61f860d68b08d"
+  },
+  "target_id": "proposition"
+}
