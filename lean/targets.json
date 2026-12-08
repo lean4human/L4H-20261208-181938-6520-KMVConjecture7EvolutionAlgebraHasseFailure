@@ -24,6 +24,30 @@
           "value": "此题考察有限维完备演化代数在有理数域上的同构类，能否由它们在各个完备化上的同构类确定。"
         }
       },
+      "review": {
+        "boundary_cases": "The two dimensions are free to vary and any local isomorphism forces equality. Dimension zero gives no witness to rational nonisomorphism. Disconnected supports and arbitrary local isomorphisms are included.",
+        "correspondence": {
+          "conclusion": "The existence conjecture asserts that such a pair can be nonisomorphic over ℚ.",
+          "correspondence": "The frozen existential proposition has precisely these conjuncts. Its isomorphism relation allows all multiplicative linear bijections. Lean elaborates the frozen file and the equivalence with the fixed upstream proposition.",
+          "definitions": "A rational evolution algebra has a rational natural basis. Perfection means that the span of pair products equals the carrier. A field extension extends the product bilinearly on the tensor product and isomorphisms preserve multiplication.",
+          "hypotheses": "The same two perfect rational evolution algebras are isomorphic over ℝ and over ℚₚ for every prime p.",
+          "reviewer": "site-review-NOHwetSJSiZd-OLBmAwg2521rivE40RFI7kkMgs8ykc",
+          "scope": "The target is Conjecture 7. Question 44 asks about forms and their classification, Question 45 concerns reduction modulo primes, and the cyclic rank-two example in the source discussion is a special case.",
+          "source_statement": "arXiv:2610.22248v1, §2.3, p. 28, Conjecture 7. Page 3, §1.1 supplies the finite-dimensional convention and the definitions."
+        },
+        "dependencies": "Mathlib at 56a005855ea17e0b0958f73ec801ae140b0a1679 supplies the linear and p-adic constructions. Liu's Corollary 1.2 and §§2–5 give the written refutation. The fixed TrureTuring module defines the same claim and proves one-field monomial and component reductions.",
+        "domains": "The two carriers are arbitrary finite-dimensional ℚ-vector spaces with rational natural bases. The local domains are ℝ and Padic p for every natural prime p.",
+        "evidence": {
+          "audit_sha256": "70e8d18c0d3a210c7feb45cc05e1f3cb2ea32e7893da500b464c6aa555b0fe6a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "af68eaecd0da04027cb2b1d39fd4504aa103448002a18b80b0608c458010f37e"
+        },
+        "nonvacuity": "The hypotheses on the class of algebras and the local conditions are simultaneously satisfied by a pair consisting of the same one-dimensional algebra with basis vector e and e² = e. The existence claim also requires rational nonisomorphism.",
+        "preparer": "site-publication-c95ede64e988b13b672da2d528bfc9f34eeb1afb",
+        "reviewer": "site-review-NOHwetSJSiZd-OLBmAwg2521rivE40RFI7kkMgs8ykc",
+        "source_sha256": "f35e0a546b69bee82d2873c2b812efffcb8b757b1891eb881bb1942a57175197",
+        "target_digest": "6945ab16eaf434d02769500671d93073505ad650a961bc686bf61f860d68b08d"
+      },
       "source": {
         "authors": [
           "Ivan Kaygorodov",
@@ -36,7 +60,7 @@
         "revision": "c95ede64e988b13b672da2d528bfc9f34eeb1afb",
         "sha256": "f35e0a546b69bee82d2873c2b812efffcb8b757b1891eb881bb1942a57175197"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6945ab16eaf434d02769500671d93073505ad650a961bc686bf61f860d68b08d"
     }
   }

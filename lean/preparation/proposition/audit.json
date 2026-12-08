@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The finite basis may be empty. Any two zero-dimensional algebras have a rational isomorphism.",
+      "clause": "rational-evolution-algebras",
+      "conclusion": "A and B range over the rational evolution algebras specified in §1.1.",
+      "definitions": "Each carrier is a rational vector space with bilinear multiplication and a rational basis indexed by Fin n whose distinct elements multiply to zero.",
+      "dependencies": "Mathlib supplies Basis, FiniteDimensional and linear maps.",
+      "hypotheses": "Finite dimensionality and a natural basis are part of the structure. The natural-basis identity and bilinearity imply commutativity.",
+      "nonvacuity": "Every finite-dimensional rational algebra of the stated kind can be represented on Fin n → ℚ by transporting multiplication along a natural basis.",
+      "quantifiers": "There are two existentially quantified rational algebras of arbitrary finite dimension.",
+      "scope_and_credit": "Section 1.1 fixes the finite-dimensional convention and defines a natural basis.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a natural basis this span equals the span of the basis squares, which handles dimension zero as well.",
+      "clause": "perfection",
+      "conclusion": "The condition is A² = A and B² = B as defined in §1.1.",
+      "definitions": "Perfect takes the submodule span of the set of all pair products and equates it to the full space.",
+      "dependencies": "Mathlib supplies Submodule.span. No classification hypotheses are required.",
+      "hypotheses": "The span uses the rational ground field for each algebra.",
+      "nonvacuity": "The one-dimensional rational algebra with e² = e satisfies the perfection condition.",
+      "quantifiers": "Both existentially quantified rational algebras must be perfect.",
+      "scope_and_credit": "Section 1.1 uses the condition A² = A. Connectedness and simplicity do not occur among the hypotheses.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Any real isomorphism is permitted, with no designated action on either natural basis.",
+      "clause": "real-extension",
+      "conclusion": "A multiplicative ℝ-linear equivalence identifies the two scalar extensions.",
+      "definitions": "BilinMap.baseChange extends both products to their real tensor products, with the pure tensor multiplication rule in the manuscript.",
+      "dependencies": "Mathlib supplies real scalars, tensor base change and linear equivalences.",
+      "hypotheses": "The field is ℝ with its rational algebra structure.",
+      "nonvacuity": "For A = B the real isomorphism condition has the identity witness.",
+      "quantifiers": "There exists a real algebra isomorphism for the same pair A and B.",
+      "scope_and_credit": "The real place is part of the original existence assertion. Liu's written argument only needs the finite places.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The binder includes p = 2 and imposes no compatibility among the isomorphisms.",
+      "clause": "padic-extensions",
+      "conclusion": "For every prime there is a multiplicative linear equivalence of the two extended algebras.",
+      "definitions": "Padic p is Mathlib's p-adic number field, the completion of ℚ in the p-adic norm.",
+      "dependencies": "Mathlib supplies Padic and BilinMap.baseChange.",
+      "hypotheses": "The binder equips each prime with Fact p.Prime. The multiplication is extended by tensor base change.",
+      "nonvacuity": "For two identical algebras every completion has the identity isomorphism.",
+      "quantifiers": "The surrounding binder is ∀ (p : ℕ) (hp : p.Prime). Each prime may have its own isomorphism.",
+      "scope_and_credit": "Conjecture 7 quantifies over every prime. Liu's Corollary 1.2 uses these hypotheses to obtain a rational isomorphism.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Any local isomorphism forces equality of dimensions. In dimension zero the rational nonisomorphism condition cannot hold.",
+      "clause": "rational-nonisomorphism",
+      "conclusion": "There is no rational isomorphism for the pair required by the conjecture.",
+      "definitions": "Isomorphic quantifies over all linear equivalences and requires multiplication preservation for every pair of elements.",
+      "dependencies": "Mathlib supplies linear equivalences. The frozen target is equivalent to the pinned upstream declaration claim by the independently compiled equivalence.",
+      "hypotheses": "This conjunct concerns the original rational products.",
+      "nonvacuity": "For unequal rational isomorphism classes this conjunct has its ordinary mathematical meaning, while the local conditions also have to hold.",
+      "quantifiers": "The negation excludes every rational linear equivalence preserving the product.",
+      "scope_and_credit": "The negative rational-isomorphism clause gives the existence conjecture its direction. Liu proves the opposite universal implication in Corollary 1.2.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "af68eaecd0da04027cb2b1d39fd4504aa103448002a18b80b0608c458010f37e",
+  "repository": "lean4human/L4H-20261208-181938-6520-KMVConjecture7EvolutionAlgebraHasseFailure",
+  "reviewer_operation": "site-review-NOHwetSJSiZd-OLBmAwg2521rivE40RFI7kkMgs8ykc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The authors, date, definitions on p. 3 and exact quantified claim on p. 28 were checked against arXiv:2610.22248v1. The frozen manuscript, bilingual publication and registered Lean target preserve finite-dimensional rational evolution algebras, perfection of each algebra, the real scalar extension, every p-adic scalar extension and rational nonisomorphism. The independent compilation checks the frozen target and its equivalence to TrureTuring's fixed claim. Liu's written refutation uses the all-prime local-to-global theorem. The compiled upstream declarations give the algebraic reductions within each extension field, with the arithmetic local-to-global step still missing in Lean.",
+  "source_digest": "f35e0a546b69bee82d2873c2b812efffcb8b757b1891eb881bb1942a57175197",
+  "target_id": "proposition"
+}
