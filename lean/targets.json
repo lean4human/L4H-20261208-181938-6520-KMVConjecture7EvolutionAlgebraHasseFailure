@@ -9,5 +9,35 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261208-181938-6520-KMVConjecture7EvolutionAlgebraHasseFailure",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Do there exist finite-dimensional perfect evolution algebras $A$ and $B$ over $\\mathbb{Q}$ that are isomorphic after scalar extension to $\\mathbb{R}$ and to $\\mathbb{Q}_p$ for every prime $p$, but are not isomorphic over $\\mathbb{Q}$?",
+          "title": "Failure of the Hasse Principle for Perfect Evolution Algebras (Kaygorodov–Martín González–Viruel Conjecture 7)",
+          "value": "This asks whether the isomorphism classes of finite-dimensional perfect rational evolution algebras are determined by their classes over the completions of the rationals."
+        },
+        "zh": {
+          "statement": "是否存在两个有限维完备演化 $\\mathbb{Q}$-代数 $A$ 和 $B$，在扩标量到 $\\mathbb{R}$ 后同构，且对每个素数 $p$ 在扩标量到 $\\mathbb{Q}_p$ 后同构，但在 $\\mathbb{Q}$ 上不同构？",
+          "title": "Kaygorodov–Martín González–Viruel 猜想 7（完备演化代数的哈塞原理失效）",
+          "value": "此题考察有限维完备演化代数在有理数域上的同构类，能否由它们在各个完备化上的同构类确定。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Ivan Kaygorodov",
+          "Cándido Martín González",
+          "Antonio Viruel"
+        ],
+        "locator": "arXiv:2610.22248v1, §2.3, p. 28, Conjecture 7 (Failure of the Hasse principle).",
+        "path": "README.md",
+        "prior_credit": "Kaygorodov, Martín González and Viruel posed the existence conjecture in v1. Dylan Z. Liu gave a written refutation in Corollary 1.2 of The Hasse Principle for Perfect Evolution Algebras. For perfect evolution algebras over $\\mathbb{Q}$, isomorphism over every $\\mathbb{Q}_p$ already implies isomorphism over $\\mathbb{Q}$.",
+        "revision": "c95ede64e988b13b672da2d528bfc9f34eeb1afb",
+        "sha256": "f35e0a546b69bee82d2873c2b812efffcb8b757b1891eb881bb1942a57175197"
+      },
+      "state": "preparing",
+      "target_digest": "6945ab16eaf434d02769500671d93073505ad650a961bc686bf61f860d68b08d"
+    }
+  }
 }
